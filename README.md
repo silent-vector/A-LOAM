@@ -62,3 +62,5 @@ The build process may take a while depends on your machine. After that, run `./r
 ## 6.Acknowledgements
 Thanks for LOAM(J. Zhang and S. Singh. LOAM: Lidar Odometry and Mapping in Real-time) and [LOAM_NOTED](https://github.com/cuitaixiang/LOAM_NOTED).
 
+针对ubuntu 20.04.6进行了修改与适配
+
